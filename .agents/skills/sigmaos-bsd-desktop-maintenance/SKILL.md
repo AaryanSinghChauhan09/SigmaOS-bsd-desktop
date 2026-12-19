@@ -1,6 +1,6 @@
 ---
 name: sigmaos-bsd-desktop-maintenance
-description: Maintain SigmaOS-bsd-desktop (system): SigmaOS component: SigmaOS-bsd-desktop
+description: "Maintain SigmaOS-bsd-desktop (system): SigmaOS component: SigmaOS-bsd-desktop"
 ---
 
 # SigmaOS-bsd-desktop Maintenance & Parity Skill
