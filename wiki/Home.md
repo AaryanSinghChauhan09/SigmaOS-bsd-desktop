@@ -1,6 +1,6 @@
 # SigmaOS-bsd-desktop
 
-SigmaOS component: SigmaOS-bsd-desktop
+BSD system persona for SigmaOS.
 
 ## Overview
 
