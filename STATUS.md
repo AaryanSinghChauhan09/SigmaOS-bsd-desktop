@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS component: SigmaOS-bsd-desktop
+- **Description:** BSD system persona for SigmaOS
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-bsd-desktop` · Version `0.1.0` · Kind `desktop_env` · Category `Desktop Environment`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
